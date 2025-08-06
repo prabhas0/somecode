@@ -1,0 +1,12 @@
+#include<iostream>
+using namespace std;
+ bool ispalindrome(string s,int i,int j){
+   if(s[i]!=s[j]) return false;
+   else return ispalindrome(s,i+1,j-1);
+}
+int main(){
+    string s="ror";
+ 
+  cout<<ispalindrome(s,0,s.length()-1);
+    
+}
